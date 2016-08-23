@@ -2,4 +2,4 @@
 
 For me it is not simplified enough.  
   
-![](Resources/AUPLifecycle.png)
+![](https://github.com/nopara73/SoleAUP/blob/master/Resources/AUPLifecycle.png)
