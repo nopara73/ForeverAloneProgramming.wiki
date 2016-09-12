@@ -1,4 +1,4 @@
-#Excerpt form the book: [Pragmatic Thinking and Learning](https://pragprog.com/book/ahptl/pragmatic-thinking-and-learning)  
+Excerpt form the book: [Pragmatic Thinking and Learning](https://pragprog.com/book/ahptl/pragmatic-thinking-and-learning)  
   
 ##Stage 1: Novices  
 Novices, by definition, have little or no previous experience
