@@ -1,6 +1,6 @@
 > [The Agile Unified Process (AUP)](http://www.ambysoft.com/unifiedprocess/agileUP.html#Overview) is a simplified version of the Rational Unified Process (RUP). It describes a simple, easy to understand approach to developing business application software using agile techniques and concepts yet still remaining true to the RUP.  
 
-For me it is not simplified enough. This discovery is the main driver of the FAP process.  
+I have stolen the skeleton of AUP. This crime was an organic process, I had been using AUP for so long, at so many projects that one day I realized I am no longer doing it anymore. This is how Forever Alone Programming borned.
 
 # Overview  
 ![](https://github.com/nopara73/ForeverAloneProgramming/blob/master/Resources/AUPLifecycle.png)
